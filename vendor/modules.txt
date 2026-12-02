@@ -1,16 +1,16 @@
-# github.com/0magnet/calvin v0.0.1-0.20261125222219-4228c77b6748
+# github.com/0magnet/calvin v0.0.1-0.20261202204712-d5f13fc85265
 ## explicit; go 1.26.0
 github.com/0magnet/calvin
 github.com/0magnet/calvin/clihelp
-# github.com/0magnet/coloredcobra v1.0.4-0.20261012213101-faa6bd8f94c5
-## explicit; go 1.26.0
-github.com/0magnet/coloredcobra
 # github.com/fatih/color v1.19.0
 ## explicit; go 1.25.0
 github.com/fatih/color
 # github.com/inconshreveable/mousetrap v1.1.0
 ## explicit; go 1.18
 github.com/inconshreveable/mousetrap
+# github.com/ivanpirog/coloredcobra v1.0.2-0.20261108023330-9f19e1d2ab67
+## explicit; go 1.15
+github.com/ivanpirog/coloredcobra
 # github.com/mattn/go-colorable v0.1.16
 ## explicit; go 1.18
 github.com/mattn/go-colorable
